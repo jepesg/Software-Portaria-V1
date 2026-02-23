@@ -1,0 +1,341 @@
+/* ==========================
+   Arquivo: Global.css
+   Descrição: Folha de estilos global da aplicação.
+   Contém definições de variáveis, resets, tipografia e componentes comuns (botões, cards, tabelas).
+   Tema: Modern & Premium (Dark/Gold/Light).
+   ========================== */
+:root {
+    --primary-dark: #303636;
+    --primary-gold: #dfbc48;
+    --primary-gold-hover: #c0a23c;
+    --bg-light: #f4f6f9;
+    --text-dark: #2c3e50;
+    --white: #ffffff;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --radius: 8px;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+}
+
+/* Headers */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+/* Header Bar */
+.custom-header {
+    background-color: var(--primary-dark);
+    padding: 1rem 0;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 2rem;
+}
+
+.custom-header .logo {
+    color: var(--primary-gold);
+    font-size: 1.5rem;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.custom-header .btn-danger {
+    background-color: transparent;
+    border: 1px solid var(--primary-gold);
+    color: var(--primary-gold);
+    transition: all 0.3s ease;
+}
+
+.custom-header .btn-danger:hover {
+    background-color: var(--primary-gold);
+    color: var(--primary-dark);
+    border-color: var(--primary-gold);
+}
+
+/* Buttons */
+.btn {
+    border-radius: var(--radius);
+    padding: 0.5rem 1.2rem;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-success {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--primary-gold);
+}
+
+.btn-success:hover {
+    background-color: #232727;
+    border-color: #232727;
+    color: var(--white);
+    transform: translateY(-1px);
+}
+
+.btn-warning {
+    background-color: var(--primary-gold);
+    border-color: var(--primary-gold);
+    color: var(--primary-dark);
+}
+
+.btn-warning:hover {
+    background-color: var(--primary-gold-hover);
+    border-color: var(--primary-gold-hover);
+    color: var(--white);
+}
+
+.btn-primary {
+    background-color: #4a90e2;
+    border-color: #4a90e2;
+}
+
+/* Tables */
+.table-container {
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem;
+    overflow: hidden;
+}
+
+.table {
+    margin-bottom: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table thead th {
+    background-color: var(--primary-dark);
+    color: var(--primary-gold);
+    border: none;
+    padding: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.table tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table tbody tr:hover {
+    background-color: #fafafa;
+}
+
+/* Badges */
+.badge {
+    padding: 0.5em 0.8em;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.badge.bg-warning {
+    background-color: #fff3cd !important;
+    color: #856404 !important;
+    border: 1px solid #ffeeba;
+}
+
+.text-success {
+    color: #28a745 !important;
+    font-weight: 600;
+}
+
+/* Forms */
+.form-control,
+.form-select {
+    border-radius: var(--radius);
+    padding: 0.75rem;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-gold);
+    box-shadow: 0 0 0 0.2rem rgba(223, 188, 72, 0.25);
+}
+
+.card {
+    border: none;
+    box-shadow: var(--shadow-md);
+    border-radius: var(--radius);
+}
+
+/* Login Page Specifics */
+body.login-page {
+    background: linear-gradient(135deg, var(--primary-dark), #1c1c1c);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background-color: var(--primary-dark);
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 400px;
+    color: var(--primary-gold);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.login-card h2 {
+    color: var(--primary-gold);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.login-card .form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--white);
+}
+
+.login-card .form-control:focus {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: var(--primary-gold);
+}
+
+.login-card .form-label {
+    color: #ccc;
+}
+
+.btn-login {
+    background-color: var(--primary-gold);
+    color: var(--primary-dark);
+    font-weight: bold;
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 1rem;
+}
+
+.btn-login:hover {
+    background-color: var(--primary-gold-hover);
+    color: var(--white);
+}
+
+.login-footer {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* ==========================
+   Dark Mode Support
+   ========================== */
+body.dark-mode {
+    --bg-light: #18191a;
+    /* Dark gray background */
+    --text-dark: #e4e6eb;
+    /* Light text */
+    --white: #242526;
+    /* Dark surface for cards/tables */
+    --primary-dark: #242526;
+    /* Header background in dark mode */
+}
+
+/* Override Bootstrap bg-light */
+body.dark-mode.bg-light {
+    background-color: var(--bg-light) !important;
+    color: var(--text-dark);
+}
+
+/* Components in Dark Mode */
+body.dark-mode .card,
+body.dark-mode .table-container,
+body.dark-mode .modal-content {
+    background-color: var(--white);
+    color: var(--text-dark);
+    border-color: #3e4042;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: #3a3b3c;
+    border-color: #3e4042;
+    color: #e4e6eb;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    background-color: #3a3b3c;
+    color: #e4e6eb;
+    border-color: var(--primary-gold);
+}
+
+/* Tables */
+body.dark-mode .table {
+    color: var(--text-dark);
+    background-color: var(--white);
+    /* Ensure table has dark bg */
+    border-color: #3e4042;
+}
+
+body.dark-mode .table> :not(caption)>*>* {
+    background-color: var(--white);
+    /* Override bootstrap var */
+    color: var(--text-dark);
+    border-color: #3e4042;
+}
+
+body.dark-mode .table-striped>tbody>tr:nth-of-type(odd)>* {
+    background-color: #2a2b2d;
+    /* Slightly lighter than base dark */
+    color: var(--text-dark);
+    box-shadow: none;
+    /* Remove default bootstrap shadow/inset */
+}
+
+body.dark-mode .table-bordered td,
+body.dark-mode .table-bordered th {
+    border-color: #3e4042;
+}
+
+body.dark-mode .table-hover>tbody>tr:hover>* {
+    background-color: #3e4042;
+    /* Highlight on hover */
+    color: var(--text-dark);
+}
+
+/* Fix for table head if it explicitly uses table-dark but we want consistency */
+body.dark-mode .table .table-dark th {
+    background-color: #1a1b1c;
+    /* Darker header */
+    border-color: #3e4042;
+    color: var(--primary-gold);
+}
+
+/* Text Colors */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+    color: var(--primary-gold);
+}
+
+body.dark-mode .text-muted {
+    color: #b0b3b8 !important;
+}
+
+body.dark-mode .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
